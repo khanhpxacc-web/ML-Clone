@@ -1,0 +1,12 @@
+[00:00:01.718] Server  LOG     
+[00:00:01.718] Server  LOG       We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.718] Server  LOG       The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.719] Server  LOG       	- include was updated to add 'dist/types/**/*.ts'
+[00:00:01.719] Server  LOG       	- include was updated to add 'dist/dev/types/**/*.ts'
+[00:00:01.719] Server  LOG     
+[00:00:01.943] Server  LOG     ✓ Ready in 1435ms
+[00:00:25.691] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:32.764] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:01:11.235] Server  WARN    Error: Route "/properties/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:04:09.101] Server  WARN    Error: Route "/properties/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
